@@ -1,0 +1,715 @@
+French,English,Unit
+bonjour,hello / good morning,First words & pronunciation
+bonsoir,good evening,First words & pronunciation
+salut,hi / bye (informal),First words & pronunciation
+au revoir,goodbye,First words & pronunciation
+à bientôt,see you soon,First words & pronunciation
+à demain,see you tomorrow,First words & pronunciation
+bonne journée,have a nice day,First words & pronunciation
+bonne soirée,have a nice evening,First words & pronunciation
+bonne nuit,good night,First words & pronunciation
+merci,thank you,First words & pronunciation
+merci beaucoup,thank you very much,First words & pronunciation
+de rien,you're welcome,First words & pronunciation
+s'il vous plaît,please (polite),First words & pronunciation
+s'il te plaît,please (informal),First words & pronunciation
+pardon,sorry / excuse me,First words & pronunciation
+excusez-moi,excuse me (polite),First words & pronunciation
+excuse-moi,excuse me (informal),First words & pronunciation
+oui,yes,First words & pronunciation
+non,no,First words & pronunciation
+d'accord,okay / agreed,First words & pronunciation
+bien sûr,of course,First words & pronunciation
+peut-être,maybe,First words & pronunciation
+ça va ?,how are you? (informal),First words & pronunciation
+ça va bien,I'm fine,First words & pronunciation
+très bien,very well,First words & pronunciation
+pas mal,not bad,First words & pronunciation
+"comme ci, comme ça",so-so,First words & pronunciation
+et vous ?,and you? (polite),First words & pronunciation
+et toi ?,and you? (informal),First words & pronunciation
+bienvenue,welcome,First words & pronunciation
+monsieur,sir / Mr.,First words & pronunciation
+madame,ma'am / Mrs. / Ms.,First words & pronunciation
+à tout à l'heure,see you later today,First words & pronunciation
+je ne comprends pas,I don't understand,First words & pronunciation
+"répétez, s'il vous plaît",please repeat (polite),First words & pronunciation
+"plus lentement, s'il vous plaît","more slowly, please",First words & pronunciation
+je,I,Introduce yourself
+tu,you (informal singular),Introduce yourself
+il,he,Introduce yourself
+elle,she,Introduce yourself
+on,we / one (informal),Introduce yourself
+nous,we,Introduce yourself
+vous,you (polite or plural),Introduce yourself
+ils,they (masculine or mixed),Introduce yourself
+elles,they (feminine),Introduce yourself
+être,to be,Introduce yourself
+je suis,I am,Introduce yourself
+tu es,you are (informal),Introduce yourself
+il est,he is,Introduce yourself
+elle est,she is,Introduce yourself
+nous sommes,we are,Introduce yourself
+vous êtes,you are (polite or plural),Introduce yourself
+ils sont,they are (masculine or mixed),Introduce yourself
+elles sont,they are (feminine),Introduce yourself
+je m'appelle,my name is,Introduce yourself
+comment vous appelez-vous ?,what is your name? (polite),Introduce yourself
+enchanté,nice to meet you (male speaker),Introduce yourself
+enchantée,nice to meet you (female speaker),Introduce yourself
+le prénom,first name,Introduce yourself
+le nom,name / surname,Introduce yourself
+le pays,country,Introduce yourself
+la Suisse,Switzerland,Introduce yourself
+les États-Unis,United States,Introduce yourself
+la France,France,Introduce yourself
+l'Angleterre,England,Introduce yourself
+américain,American (masculine),Introduce yourself
+américaine,American (feminine),Introduce yourself
+suisse,Swiss (masculine or feminine),Introduce yourself
+français,French (masculine),Introduce yourself
+française,French (feminine),Introduce yourself
+anglais,English (masculine),Introduce yourself
+anglaise,English (feminine),Introduce yourself
+j'habite en Suisse,I live in Switzerland,Introduce yourself
+je viens des États-Unis,I come from the United States,Introduce yourself
+je parle anglais,I speak English,Introduce yourself
+j'apprends le français,I'm learning French,Introduce yourself
+zéro,zero,Numbers & age
+un,one,Numbers & age
+deux,two,Numbers & age
+trois,three,Numbers & age
+quatre,four,Numbers & age
+cinq,five,Numbers & age
+six,six,Numbers & age
+sept,seven,Numbers & age
+huit,eight,Numbers & age
+neuf,nine,Numbers & age
+dix,ten,Numbers & age
+onze,eleven,Numbers & age
+douze,twelve,Numbers & age
+treize,thirteen,Numbers & age
+quatorze,fourteen,Numbers & age
+quinze,fifteen,Numbers & age
+seize,sixteen,Numbers & age
+dix-sept,seventeen,Numbers & age
+dix-huit,eighteen,Numbers & age
+dix-neuf,nineteen,Numbers & age
+vingt,twenty,Numbers & age
+vingt et un,twenty-one,Numbers & age
+trente,thirty,Numbers & age
+quarante,forty,Numbers & age
+cinquante,fifty,Numbers & age
+soixante,sixty,Numbers & age
+soixante-dix,seventy (France),Numbers & age
+septante,seventy (Swiss French),Numbers & age
+quatre-vingts,eighty,Numbers & age
+huitante,eighty (some Swiss cantons),Numbers & age
+quatre-vingt-dix,ninety (France),Numbers & age
+nonante,ninety (Swiss French),Numbers & age
+cent,one hundred,Numbers & age
+mille,one thousand,Numbers & age
+avoir,to have,Numbers & age
+j'ai,I have,Numbers & age
+tu as,you have (informal),Numbers & age
+il a,he has,Numbers & age
+nous avons,we have,Numbers & age
+vous avez,you have (polite or plural),Numbers & age
+ils ont,they have (masculine or mixed),Numbers & age
+quel âge avez-vous ?,how old are you? (polite),Numbers & age
+j'ai trente ans,I am thirty years old,Numbers & age
+le numéro,number,Numbers & age
+le téléphone,telephone,Numbers & age
+un livre,a book,Objects & articles
+une table,a table,Objects & articles
+une chaise,a chair,Objects & articles
+un stylo,a pen,Objects & articles
+un crayon,a pencil,Objects & articles
+un cahier,a notebook,Objects & articles
+un sac,a bag,Objects & articles
+une clé,a key,Objects & articles
+un téléphone,a phone,Objects & articles
+un ordinateur,a computer,Objects & articles
+un écran,a screen,Objects & articles
+une montre,a watch,Objects & articles
+une photo,a photo,Objects & articles
+une bouteille,a bottle,Objects & articles
+un verre,a glass,Objects & articles
+une tasse,a cup,Objects & articles
+une porte,a door,Objects & articles
+une fenêtre,a window,Objects & articles
+un mur,a wall,Objects & articles
+un papier,a piece of paper,Objects & articles
+un journal,a newspaper,Objects & articles
+un vélo,a bicycle,Objects & articles
+une voiture,a car,Objects & articles
+un train,a train,Objects & articles
+un bus,a bus,Objects & articles
+une maison,a house,Objects & articles
+un appartement,an apartment,Objects & articles
+une école,a school,Objects & articles
+un bureau,an office / desk,Objects & articles
+un cadeau,a gift,Objects & articles
+un objet,an object,Objects & articles
+les clés,the keys,Objects & articles
+des livres,some books,Objects & articles
+c'est,it is / this is,Objects & articles
+ce sont,these are,Objects & articles
+qu'est-ce que c'est ?,what is it?,Objects & articles
+la famille,family,Family & people
+le père,father,Family & people
+la mère,mother,Family & people
+les parents,parents,Family & people
+le frère,brother,Family & people
+la sœur,sister,Family & people
+le mari,husband,Family & people
+la femme,wife / woman,Family & people
+le fils,son,Family & people
+la fille,daughter / girl,Family & people
+l'enfant,child,Family & people
+le bébé,baby,Family & people
+le grand-père,grandfather,Family & people
+la grand-mère,grandmother,Family & people
+les grands-parents,grandparents,Family & people
+l'oncle,uncle,Family & people
+la tante,aunt,Family & people
+le cousin,male cousin,Family & people
+la cousine,female cousin,Family & people
+l'ami,male friend,Family & people
+l'amie,female friend,Family & people
+le voisin,male neighbour,Family & people
+la voisine,female neighbour,Family & people
+le collègue,male colleague,Family & people
+la collègue,female colleague,Family & people
+le chien,dog,Family & people
+le chat,cat,Family & people
+le nom de famille,surname,Family & people
+mon père,my father,Family & people
+ma mère,my mother,Family & people
+mes parents,my parents,Family & people
+ton frère,your brother (informal),Family & people
+ta sœur,your sister (informal),Family & people
+son mari,his/her husband,Family & people
+sa femme,his/her wife,Family & people
+notre maison,our house,Family & people
+votre famille,your family (polite or plural),Family & people
+leurs enfants,their children,Family & people
+marié,married (masculine),Family & people
+mariée,married (feminine),Family & people
+célibataire,single (not married),Family & people
+parler,to speak,Everyday actions
+travailler,to work,Everyday actions
+habiter,to live / reside,Everyday actions
+aimer,to like / love,Everyday actions
+adorer,to love / adore,Everyday actions
+détester,to hate,Everyday actions
+écouter,to listen to,Everyday actions
+regarder,to watch / look at,Everyday actions
+jouer,to play,Everyday actions
+marcher,to walk,Everyday actions
+chercher,to look for,Everyday actions
+trouver,to find,Everyday actions
+donner,to give,Everyday actions
+demander,to ask,Everyday actions
+répondre,to answer,Everyday actions
+manger,to eat,Everyday actions
+boire,to drink,Everyday actions
+acheter,to buy,Everyday actions
+payer,to pay,Everyday actions
+préparer,to prepare,Everyday actions
+cuisiner,to cook,Everyday actions
+laver,to wash,Everyday actions
+nettoyer,to clean,Everyday actions
+ranger,to tidy,Everyday actions
+porter,to wear / carry,Everyday actions
+ouvrir,to open,Everyday actions
+fermer,to close,Everyday actions
+commencer,to start,Everyday actions
+terminer,to finish,Everyday actions
+continuer,to continue,Everyday actions
+arriver,to arrive,Everyday actions
+rester,to stay,Everyday actions
+partir,to leave,Everyday actions
+rentrer,to return home,Everyday actions
+attendre,to wait,Everyday actions
+étudier,to study,Everyday actions
+apprendre,to learn,Everyday actions
+comprendre,to understand,Everyday actions
+lire,to read,Everyday actions
+écrire,to write,Everyday actions
+dormir,to sleep,Everyday actions
+courir,to run,Everyday actions
+nager,to swim,Everyday actions
+visiter,to visit (a place),Everyday actions
+habiter à Berne,to live in Bern,Everyday actions
+le pain,bread,Food & drinks
+le beurre,butter,Food & drinks
+le fromage,cheese,Food & drinks
+le lait,milk,Food & drinks
+l'eau,water,Food & drinks
+le café,coffee,Food & drinks
+le thé,tea,Food & drinks
+le chocolat,chocolate,Food & drinks
+le sucre,sugar,Food & drinks
+le sel,salt,Food & drinks
+le poivre,pepper,Food & drinks
+l'huile,oil,Food & drinks
+le riz,rice,Food & drinks
+les pâtes,pasta,Food & drinks
+la soupe,soup,Food & drinks
+la salade,salad,Food & drinks
+la viande,meat,Food & drinks
+le poulet,chicken,Food & drinks
+le poisson,fish,Food & drinks
+le bœuf,beef,Food & drinks
+le porc,pork,Food & drinks
+l'œuf,egg,Food & drinks
+les légumes,vegetables,Food & drinks
+les fruits,fruit,Food & drinks
+la pomme,apple,Food & drinks
+la banane,banana,Food & drinks
+l'orange,orange,Food & drinks
+la tomate,tomato,Food & drinks
+la carotte,carrot,Food & drinks
+la pomme de terre,potato,Food & drinks
+l'oignon,onion,Food & drinks
+l'ail,garlic,Food & drinks
+le croissant,croissant,Food & drinks
+le sandwich,sandwich,Food & drinks
+le gâteau,cake,Food & drinks
+la glace,ice cream,Food & drinks
+le jus,juice,Food & drinks
+le petit-déjeuner,breakfast,Food & drinks
+le déjeuner,lunch (France),Food & drinks
+le dîner,dinner (France),Food & drinks
+le souper,evening meal (Swiss French),Food & drinks
+le repas,meal,Food & drinks
+le menu,menu,Food & drinks
+l'addition,bill (restaurant),Food & drinks
+je voudrais,I would like,Food & drinks
+j'ai faim,I'm hungry,Food & drinks
+j'ai soif,I'm thirsty,Food & drinks
+c'est délicieux,it's delicious,Food & drinks
+sans sucre,without sugar,Food & drinks
+à emporter,to take away,Food & drinks
+sur place,to eat here,Food & drinks
+lundi,Monday,"Time, dates & routines"
+mardi,Tuesday,"Time, dates & routines"
+mercredi,Wednesday,"Time, dates & routines"
+jeudi,Thursday,"Time, dates & routines"
+vendredi,Friday,"Time, dates & routines"
+samedi,Saturday,"Time, dates & routines"
+dimanche,Sunday,"Time, dates & routines"
+janvier,January,"Time, dates & routines"
+février,February,"Time, dates & routines"
+mars,March,"Time, dates & routines"
+avril,April,"Time, dates & routines"
+mai,May,"Time, dates & routines"
+juin,June,"Time, dates & routines"
+juillet,July,"Time, dates & routines"
+août,August,"Time, dates & routines"
+septembre,September,"Time, dates & routines"
+octobre,October,"Time, dates & routines"
+novembre,November,"Time, dates & routines"
+décembre,December,"Time, dates & routines"
+aujourd'hui,today,"Time, dates & routines"
+demain,tomorrow,"Time, dates & routines"
+hier,yesterday,"Time, dates & routines"
+maintenant,now,"Time, dates & routines"
+bientôt,soon,"Time, dates & routines"
+plus tard,later,"Time, dates & routines"
+le matin,morning,"Time, dates & routines"
+l'après-midi,afternoon,"Time, dates & routines"
+le soir,evening,"Time, dates & routines"
+la nuit,night,"Time, dates & routines"
+midi,noon,"Time, dates & routines"
+minuit,midnight,"Time, dates & routines"
+une heure,one hour,"Time, dates & routines"
+une minute,one minute,"Time, dates & routines"
+la semaine,week,"Time, dates & routines"
+le mois,month,"Time, dates & routines"
+l'année,year,"Time, dates & routines"
+le week-end,weekend,"Time, dates & routines"
+à quelle heure ?,at what time?,"Time, dates & routines"
+il est huit heures,it is eight o'clock,"Time, dates & routines"
+et demie,and a half (time),"Time, dates & routines"
+et quart,quarter past,"Time, dates & routines"
+moins le quart,quarter to,"Time, dates & routines"
+se lever,to get up,"Time, dates & routines"
+se réveiller,to wake up,"Time, dates & routines"
+se laver,to wash oneself,"Time, dates & routines"
+s'habiller,to get dressed,"Time, dates & routines"
+se coucher,to go to bed,"Time, dates & routines"
+je me lève,I get up,"Time, dates & routines"
+je me couche,I go to bed,"Time, dates & routines"
+souvent,often,"Time, dates & routines"
+toujours,always,"Time, dates & routines"
+parfois,sometimes,"Time, dates & routines"
+jamais,never,"Time, dates & routines"
+aller,to go,Getting around
+je vais,I go / I am going,Getting around
+tu vas,you go (informal),Getting around
+il va,he goes,Getting around
+nous allons,we go,Getting around
+vous allez,you go (polite or plural),Getting around
+ils vont,they go (masculine or mixed),Getting around
+la gare,train station,Getting around
+l'arrêt de bus,bus stop,Getting around
+le quai,platform,Getting around
+le billet,ticket,Getting around
+l'horaire,timetable,Getting around
+le trajet,journey,Getting around
+le retard,delay,Getting around
+le départ,departure,Getting around
+l'arrivée,arrival,Getting around
+la correspondance,connection,Getting around
+le centre-ville,city centre,Getting around
+la rue,street,Getting around
+la route,road,Getting around
+le carrefour,intersection,Getting around
+le pont,bridge,Getting around
+la banque,bank,Getting around
+la poste,post office,Getting around
+la pharmacie,pharmacy,Getting around
+l'hôpital,hospital,Getting around
+la boulangerie,bakery,Getting around
+le supermarché,supermarket,Getting around
+la station-service,petrol station,Getting around
+à gauche,to the left,Getting around
+à droite,to the right,Getting around
+tout droit,straight ahead,Getting around
+près de,near,Getting around
+loin de,far from,Getting around
+à côté de,next to,Getting around
+en face de,opposite,Getting around
+devant,in front of,Getting around
+derrière,behind,Getting around
+entre,between,Getting around
+à pied,on foot,Getting around
+en voiture,by car,Getting around
+en train,by train,Getting around
+où est la gare ?,where is the train station?,Getting around
+combien de temps ?,how long?,Getting around
+la chambre,bedroom,Home & describing things
+la cuisine,kitchen,Home & describing things
+le salon,living room,Home & describing things
+la salle de bains,bathroom,Home & describing things
+les toilettes,toilet / restroom,Home & describing things
+le couloir,hallway,Home & describing things
+le jardin,garden,Home & describing things
+le balcon,balcony,Home & describing things
+le garage,garage,Home & describing things
+le toit,roof,Home & describing things
+le sol,floor,Home & describing things
+le lit,bed,Home & describing things
+le canapé,sofa,Home & describing things
+l'armoire,wardrobe,Home & describing things
+le réfrigérateur,refrigerator,Home & describing things
+le four,oven,Home & describing things
+la lampe,lamp,Home & describing things
+la douche,shower,Home & describing things
+la baignoire,bathtub,Home & describing things
+la serviette,towel,Home & describing things
+le miroir,mirror,Home & describing things
+le loyer,rent,Home & describing things
+la clé,the key,Home & describing things
+petit,small (masculine),Home & describing things
+petite,small (feminine),Home & describing things
+grand,big / tall (masculine),Home & describing things
+grande,big / tall (feminine),Home & describing things
+beau,beautiful (masculine),Home & describing things
+belle,beautiful (feminine),Home & describing things
+nouveau,new (masculine),Home & describing things
+nouvelle,new (feminine),Home & describing things
+vieux,old (masculine),Home & describing things
+vieille,old (feminine),Home & describing things
+propre,clean,Home & describing things
+sale,dirty,Home & describing things
+rouge,red,Home & describing things
+bleu,blue (masculine),Home & describing things
+bleue,blue (feminine),Home & describing things
+vert,green (masculine),Home & describing things
+verte,green (feminine),Home & describing things
+blanc,white (masculine),Home & describing things
+blanche,white (feminine),Home & describing things
+noir,black (masculine),Home & describing things
+noire,black (feminine),Home & describing things
+jaune,yellow,Home & describing things
+gris,grey (masculine),Home & describing things
+grise,grey (feminine),Home & describing things
+il y a,there is / there are,Home & describing things
+dans,in / inside,Home & describing things
+sur,on,Home & describing things
+sous,under,Home & describing things
+le magasin,shop,Shopping & money
+le marché,market,Shopping & money
+le prix,price,Shopping & money
+l'argent,money,Shopping & money
+le franc,franc,Shopping & money
+le centime,centime,Shopping & money
+la carte bancaire,bank card,Shopping & money
+les espèces,cash,Shopping & money
+la monnaie,change / currency,Shopping & money
+le reçu,receipt,Shopping & money
+le ticket de caisse,sales receipt,Shopping & money
+la caisse,checkout,Shopping & money
+la taille,size,Shopping & money
+le vêtement,item of clothing,Shopping & money
+la chemise,shirt,Shopping & money
+le pantalon,trousers,Shopping & money
+le jean,jeans,Shopping & money
+la robe,dress,Shopping & money
+la jupe,skirt,Shopping & money
+le pull,sweater,Shopping & money
+le manteau,coat,Shopping & money
+les chaussures,shoes,Shopping & money
+les chaussettes,socks,Shopping & money
+le chapeau,hat,Shopping & money
+la ceinture,belt,Shopping & money
+cher,expensive (masculine),Shopping & money
+chère,expensive (feminine),Shopping & money
+bon marché,inexpensive,Shopping & money
+essayer,to try on / try,Shopping & money
+coûter,to cost,Shopping & money
+vendre,to sell,Shopping & money
+choisir,to choose,Shopping & money
+un kilo,one kilogram,Shopping & money
+un litre,one litre,Shopping & money
+un peu de,a little of,Shopping & money
+beaucoup de,a lot of,Shopping & money
+combien ça coûte ?,how much does it cost?,Shopping & money
+je peux payer par carte ?,can I pay by card?,Shopping & money
+c'est trop cher,it's too expensive,Shopping & money
+je prends ça,I'll take that,Shopping & money
+ce pantalon,this pair of trousers,Shopping & money
+cette chemise,this shirt,Shopping & money
+ces chaussures,these shoes,Shopping & money
+cet ordinateur,this computer,Shopping & money
+qui ?,who?,Questions & conversation
+quoi ?,what?,Questions & conversation
+que ?,what? (before a verb in a question),Questions & conversation
+où ?,where?,Questions & conversation
+quand ?,when?,Questions & conversation
+comment ?,how?,Questions & conversation
+pourquoi ?,why?,Questions & conversation
+combien ?,how much / how many?,Questions & conversation
+quel ?,which / what? (masculine),Questions & conversation
+quelle ?,which / what? (feminine),Questions & conversation
+quels ?,which / what? (masculine plural),Questions & conversation
+quelles ?,which / what? (feminine plural),Questions & conversation
+est-ce que ?,yes/no question marker,Questions & conversation
+parce que,because,Questions & conversation
+et,and,Questions & conversation
+ou,or,Questions & conversation
+mais,but,Questions & conversation
+donc,so / therefore,Questions & conversation
+aussi,also,Questions & conversation
+avec,with,Questions & conversation
+sans,without,Questions & conversation
+pour,for,Questions & conversation
+très,very,Questions & conversation
+assez,quite / enough,Questions & conversation
+trop,too (much),Questions & conversation
+un peu,a little,Questions & conversation
+bien,well,Questions & conversation
+mal,badly,Questions & conversation
+ensemble,together,Questions & conversation
+seul,alone (masculine),Questions & conversation
+vraiment,really,Questions & conversation
+je ne sais pas,I don't know,Questions & conversation
+je pense que,I think that,Questions & conversation
+qu'est-ce que ça veut dire ?,what does that mean?,Questions & conversation
+comment dit-on ... en français ?,how do you say ... in French?,Questions & conversation
+content,happy (masculine),Needs & feelings
+contente,happy (feminine),Needs & feelings
+triste,sad,Needs & feelings
+fatigué,tired (masculine),Needs & feelings
+fatiguée,tired (feminine),Needs & feelings
+malade,sick,Needs & feelings
+stressé,stressed (masculine),Needs & feelings
+inquiet,worried (masculine),Needs & feelings
+heureux,happy (masculine),Needs & feelings
+heureuse,happy (feminine),Needs & feelings
+j'ai froid,I'm cold,Needs & feelings
+j'ai chaud,I'm hot,Needs & feelings
+j'ai peur,I'm afraid,Needs & feelings
+j'ai sommeil,I'm sleepy,Needs & feelings
+j'ai besoin de,I need,Needs & feelings
+j'ai envie de,I feel like / I want to,Needs & feelings
+j'ai mal à la tête,I have a headache,Needs & feelings
+la tête,head,Needs & feelings
+le visage,face,Needs & feelings
+les yeux,eyes,Needs & feelings
+le nez,nose,Needs & feelings
+la bouche,mouth,Needs & feelings
+l'oreille,ear,Needs & feelings
+le bras,arm,Needs & feelings
+la main,hand,Needs & feelings
+le doigt,finger,Needs & feelings
+le dos,back,Needs & feelings
+le ventre,belly / stomach,Needs & feelings
+la jambe,leg,Needs & feelings
+le pied,foot,Needs & feelings
+le médecin,doctor,Needs & feelings
+le médicament,medicine,Needs & feelings
+la douleur,pain,Needs & feelings
+la fièvre,fever,Needs & feelings
+le rendez-vous,appointment,Needs & feelings
+ça fait mal,it hurts,Needs & feelings
+je ne peux pas,I can't,Needs & feelings
+je n'ai pas le temps,I don't have time,Needs & feelings
+ne ... pas,not,Needs & feelings
+pouvoir,to be able to / can,Plans & abilities
+vouloir,to want,Plans & abilities
+devoir,to have to / must,Plans & abilities
+faire,to do / make,Plans & abilities
+venir,to come,Plans & abilities
+prendre,to take,Plans & abilities
+mettre,to put,Plans & abilities
+savoir,to know how / know a fact,Plans & abilities
+connaître,to know / be familiar with,Plans & abilities
+voir,to see,Plans & abilities
+sortir,to go out,Plans & abilities
+revenir,to come back,Plans & abilities
+je peux,I can,Plans & abilities
+vous pouvez,you can (polite or plural),Plans & abilities
+je veux,I want,Plans & abilities
+vous voulez,you want (polite or plural),Plans & abilities
+je dois,I must / have to,Plans & abilities
+vous devez,you must (polite or plural),Plans & abilities
+je fais,I do / make,Plans & abilities
+je prends,I take,Plans & abilities
+je viens,I come,Plans & abilities
+je sais,I know,Plans & abilities
+je vais travailler,I'm going to work,Plans & abilities
+on va manger,we're going to eat,Plans & abilities
+ce soir,this evening,Plans & abilities
+ce matin,this morning,Plans & abilities
+la semaine prochaine,next week,Plans & abilities
+lundi prochain,next Monday,Plans & abilities
+le projet,plan / project,Plans & abilities
+libre,free / available,Plans & abilities
+occupé,busy (masculine),Plans & abilities
+possible,possible,Plans & abilities
+impossible,impossible,Plans & abilities
+facile,easy,Plans & abilities
+difficile,difficult,Plans & abilities
+je peux vous aider ?,can I help you? (polite),Plans & abilities
+je dois y aller,I have to go,Plans & abilities
+on y va ?,shall we go?,Plans & abilities
+le travail,work,Work & daily life in Switzerland
+le métier,profession / trade,Work & daily life in Switzerland
+l'entreprise,company,Work & daily life in Switzerland
+le patron,boss,Work & daily life in Switzerland
+la patronne,female boss,Work & daily life in Switzerland
+l'employé,employee (male),Work & daily life in Switzerland
+l'employée,employee (female),Work & daily life in Switzerland
+l'équipe,team,Work & daily life in Switzerland
+le chantier,construction site,Work & daily life in Switzerland
+le bâtiment,building,Work & daily life in Switzerland
+la construction,construction,Work & daily life in Switzerland
+la machine,machine,Work & daily life in Switzerland
+l'outil,tool,Work & daily life in Switzerland
+le marteau,hammer,Work & daily life in Switzerland
+le tournevis,screwdriver,Work & daily life in Switzerland
+la vis,screw,Work & daily life in Switzerland
+le clou,nail,Work & daily life in Switzerland
+le bois,wood,Work & daily life in Switzerland
+le béton,concrete,Work & daily life in Switzerland
+le casque,helmet,Work & daily life in Switzerland
+les gants,gloves,Work & daily life in Switzerland
+le plan,plan / drawing,Work & daily life in Switzerland
+la sécurité,safety,Work & daily life in Switzerland
+le contrat,contract,Work & daily life in Switzerland
+le salaire,salary,Work & daily life in Switzerland
+la pause,break,Work & daily life in Switzerland
+la réunion,meeting,Work & daily life in Switzerland
+le formulaire,form,Work & daily life in Switzerland
+la commune,municipality,Work & daily life in Switzerland
+l'assurance,insurance,Work & daily life in Switzerland
+le permis de séjour,residence permit,Work & daily life in Switzerland
+la carte d'identité,ID card,Work & daily life in Switzerland
+le passeport,passport,Work & daily life in Switzerland
+le natel,mobile phone (Swiss French),Work & daily life in Switzerland
+le portable,mobile phone (France),Work & daily life in Switzerland
+le courrier,mail,Work & daily life in Switzerland
+le canton,canton,Work & daily life in Switzerland
+les vacances,holidays,Work & daily life in Switzerland
+à l'heure,on time,Work & daily life in Switzerland
+en retard,late,Work & daily life in Switzerland
+je travaille dans la construction,I work in construction,Work & daily life in Switzerland
+le sport,sport,"Leisure, weather & preferences"
+le football,football / soccer,"Leisure, weather & preferences"
+le tennis,tennis,"Leisure, weather & preferences"
+la natation,swimming,"Leisure, weather & preferences"
+la course à pied,running,"Leisure, weather & preferences"
+la randonnée,hiking,"Leisure, weather & preferences"
+le ski,skiing,"Leisure, weather & preferences"
+la montagne,mountain,"Leisure, weather & preferences"
+le lac,lake,"Leisure, weather & preferences"
+la forêt,forest,"Leisure, weather & preferences"
+le parc,park,"Leisure, weather & preferences"
+la plage,beach,"Leisure, weather & preferences"
+le cinéma,cinema,"Leisure, weather & preferences"
+le film,film / movie,"Leisure, weather & preferences"
+la musique,music,"Leisure, weather & preferences"
+la chanson,song,"Leisure, weather & preferences"
+le concert,concert,"Leisure, weather & preferences"
+le voyage,trip,"Leisure, weather & preferences"
+la promenade,walk / stroll,"Leisure, weather & preferences"
+promener le chien,to walk the dog,"Leisure, weather & preferences"
+faire du sport,to exercise,"Leisure, weather & preferences"
+jouer au football,to play football,"Leisure, weather & preferences"
+faire du ski,to ski,"Leisure, weather & preferences"
+faire une randonnée,to go hiking,"Leisure, weather & preferences"
+le temps,weather / time,"Leisure, weather & preferences"
+le soleil,sun,"Leisure, weather & preferences"
+la pluie,rain,"Leisure, weather & preferences"
+la neige,snow,"Leisure, weather & preferences"
+le vent,wind,"Leisure, weather & preferences"
+le nuage,cloud,"Leisure, weather & preferences"
+il fait beau,the weather is nice,"Leisure, weather & preferences"
+il fait mauvais,the weather is bad,"Leisure, weather & preferences"
+il fait froid,it's cold (weather),"Leisure, weather & preferences"
+il fait chaud,it's hot (weather),"Leisure, weather & preferences"
+il pleut,it's raining,"Leisure, weather & preferences"
+il neige,it's snowing,"Leisure, weather & preferences"
+rapide,fast,"Leisure, weather & preferences"
+lent,slow (masculine),"Leisure, weather & preferences"
+plus ... que,more ... than,"Leisure, weather & preferences"
+moins ... que,less ... than,"Leisure, weather & preferences"
+aussi ... que,as ... as,"Leisure, weather & preferences"
+j'ai parlé,I spoke,Yesterday & simple stories
+j'ai travaillé,I worked,Yesterday & simple stories
+j'ai mangé,I ate,Yesterday & simple stories
+j'ai acheté,I bought,Yesterday & simple stories
+j'ai regardé,I watched,Yesterday & simple stories
+j'ai écouté,I listened,Yesterday & simple stories
+j'ai étudié,I studied,Yesterday & simple stories
+j'ai terminé,I finished,Yesterday & simple stories
+j'ai fait,I did / made,Yesterday & simple stories
+j'ai pris,I took,Yesterday & simple stories
+j'ai vu,I saw,Yesterday & simple stories
+j'ai lu,I read (past),Yesterday & simple stories
+j'ai écrit,I wrote,Yesterday & simple stories
+j'ai bu,I drank,Yesterday & simple stories
+j'ai eu,I had,Yesterday & simple stories
+j'ai été,I was / have been,Yesterday & simple stories
+j'ai compris,I understood,Yesterday & simple stories
+j'ai dormi,I slept,Yesterday & simple stories
+je suis allé,I went (male speaker),Yesterday & simple stories
+je suis allée,I went (female speaker),Yesterday & simple stories
+je suis arrivé,I arrived (male speaker),Yesterday & simple stories
+je suis arrivée,I arrived (female speaker),Yesterday & simple stories
+je suis parti,I left (male speaker),Yesterday & simple stories
+je suis partie,I left (female speaker),Yesterday & simple stories
+je suis venu,I came (male speaker),Yesterday & simple stories
+la semaine dernière,last week,Yesterday & simple stories
+le mois dernier,last month,Yesterday & simple stories
+avant-hier,the day before yesterday,Yesterday & simple stories
+hier soir,yesterday evening,Yesterday & simple stories
+puis,then,Yesterday & simple stories
+ensuite,next / afterwards,Yesterday & simple stories
+d'abord,first,Yesterday & simple stories
+finalement,finally,Yesterday & simple stories
+qu'est-ce que tu as fait ?,what did you do?,Yesterday & simple stories

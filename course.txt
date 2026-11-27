@@ -1,0 +1,816 @@
+# First words & pronunciation|Say hello and use polite expressions.|French spelling is not always phonetic. Final consonants are often silent, but not always. In bonjour, the first syllable has a nasal vowel; the French r is different from English r. Listen and repeat. Use vous for people you do not know and tu with friends. Bonjour is a safe greeting during the day.|bonjour — hello / good morning; bonsoir — good evening; merci beaucoup — thank you very much|Bonjour !|Bonjour, monsieur !|Comment ça va ?|Ça va bien, merci. Et vous ?
+bonjour|hello / good morning
+bonsoir|good evening
+salut|hi / bye (informal)
+au revoir|goodbye
+à bientôt|see you soon
+à demain|see you tomorrow
+bonne journée|have a nice day
+bonne soirée|have a nice evening
+bonne nuit|good night
+merci|thank you
+merci beaucoup|thank you very much
+de rien|you're welcome
+s'il vous plaît|please (polite)
+s'il te plaît|please (informal)
+pardon|sorry / excuse me
+excusez-moi|excuse me (polite)
+excuse-moi|excuse me (informal)
+oui|yes
+non|no
+d'accord|okay / agreed
+bien sûr|of course
+peut-être|maybe
+ça va ?|how are you? (informal)
+ça va bien|I'm fine
+très bien|very well
+pas mal|not bad
+comme ci, comme ça|so-so
+et vous ?|and you? (polite)
+et toi ?|and you? (informal)
+bienvenue|welcome
+monsieur|sir / Mr.
+madame|ma'am / Mrs. / Ms.
+à tout à l'heure|see you later today
+je ne comprends pas|I don't understand
+répétez, s'il vous plaît|please repeat (polite)
+plus lentement, s'il vous plaît|more slowly, please
+? Which greeting is appropriate in the evening?|bonsoir|bonjour|bonne nuit|Bonsoir is used when greeting someone in the evening.
+? How do you politely say please to a stranger?|s'il vous plaît|s'il te plaît|de rien|Vous is the polite form.
+? What do you say when someone thanks you?|de rien|pardon|à demain|De rien means you're welcome.
+? Which phrase asks someone to repeat?|répétez, s'il vous plaît|merci beaucoup|bienvenue|Répétez is the polite command to repeat.
+? Which phrase means goodbye?|au revoir|bien sûr|bonjour|Au revoir literally refers to seeing each other again.
+# Introduce yourself|Use être, subject pronouns and basic introductions.|Être means to be: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Before a vowel, je becomes j' (j'habite). French normally requires a subject pronoun. Use Je m'appelle + name for introductions.|Je suis américain. — I am American. (male); Je m'appelle Alex. — My name is Alex.; Vous êtes suisse ? — Are you Swiss?|Bonjour, je m'appelle Alex.|Enchanté ! Moi, c'est Marie.|Vous êtes américain ?|Oui, je suis américain.
+je|I
+tu|you (informal singular)
+il|he
+elle|she
+on|we / one (informal)
+nous|we
+vous|you (polite or plural)
+ils|they (masculine or mixed)
+elles|they (feminine)
+être|to be
+je suis|I am
+tu es|you are (informal)
+il est|he is
+elle est|she is
+nous sommes|we are
+vous êtes|you are (polite or plural)
+ils sont|they are (masculine or mixed)
+elles sont|they are (feminine)
+je m'appelle|my name is
+comment vous appelez-vous ?|what is your name? (polite)
+enchanté|nice to meet you (male speaker)
+enchantée|nice to meet you (female speaker)
+le prénom|first name
+le nom|name / surname
+le pays|country
+la Suisse|Switzerland
+les États-Unis|United States
+la France|France
+l'Angleterre|England
+américain|American (masculine)
+américaine|American (feminine)
+suisse|Swiss (masculine or feminine)
+français|French (masculine)
+française|French (feminine)
+anglais|English (masculine)
+anglaise|English (feminine)
+j'habite en Suisse|I live in Switzerland
+je viens des États-Unis|I come from the United States
+je parle anglais|I speak English
+j'apprends le français|I'm learning French
+? Je ___ américain.|suis|es|est|Je takes suis.
+? Vous ___ suisse ?|êtes|sommes|sont|Vous takes êtes.
+? How do you say “My name is Alex”?|Je m'appelle Alex.|Je suis appelle Alex.|Tu m'appelles Alex.|Je m'appelle is the standard introduction.
+? Elle ___ française.|est|es|suis|Elle takes est.
+? Nous ___ en Suisse.|sommes|êtes|sont|Nous takes sommes.
+# Numbers & age|Count, give your age and use avoir.|Avoir means to have: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. In French, you have a certain age: J'ai trente ans. Swiss French commonly uses septante (70), nonante (90), and in some cantons huitante (80); quatre-vingts is also widely used.|J'ai trente ans. — I am thirty years old.; Vous avez un téléphone ? — Do you have a phone?; Il a deux chiens. — He has two dogs.|Quel âge avez-vous ?|J'ai trente ans.|Vous avez un numéro de téléphone ?|Oui, bien sûr.
+zéro|zero
+un|one
+deux|two
+trois|three
+quatre|four
+cinq|five
+six|six
+sept|seven
+huit|eight
+neuf|nine
+dix|ten
+onze|eleven
+douze|twelve
+treize|thirteen
+quatorze|fourteen
+quinze|fifteen
+seize|sixteen
+dix-sept|seventeen
+dix-huit|eighteen
+dix-neuf|nineteen
+vingt|twenty
+vingt et un|twenty-one
+trente|thirty
+quarante|forty
+cinquante|fifty
+soixante|sixty
+soixante-dix|seventy (France)
+septante|seventy (Swiss French)
+quatre-vingts|eighty
+huitante|eighty (some Swiss cantons)
+quatre-vingt-dix|ninety (France)
+nonante|ninety (Swiss French)
+cent|one hundred
+mille|one thousand
+avoir|to have
+j'ai|I have
+tu as|you have (informal)
+il a|he has
+nous avons|we have
+vous avez|you have (polite or plural)
+ils ont|they have (masculine or mixed)
+quel âge avez-vous ?|how old are you? (polite)
+j'ai trente ans|I am thirty years old
+le numéro|number
+le téléphone|telephone
+? J'___ vingt ans.|ai|suis|est|Age uses avoir, not être.
+? In Swiss French, septante means...|70|60|90|Septante is 70.
+? Nous ___ deux chiens.|avons|avez|ont|Nous takes avons.
+? Which means 15?|quinze|cinq|cinquante|Quinze is fifteen.
+? Vous ___ un téléphone ?|avez|as|ai|Vous takes avez.
+# Objects & articles|Learn masculine and feminine nouns.|Every French noun has a grammatical gender. Use un for masculine and une for feminine; le and la mean the. Before a vowel or mute h, le/la becomes l'. In the plural, use des (some) or les (the). Learn nouns together with an article.|un livre — a book; une table — a table; l'école — the school|Qu'est-ce que c'est ?|C'est un livre.|Et ça ?|C'est une clé.
+un livre|a book
+une table|a table
+une chaise|a chair
+un stylo|a pen
+un crayon|a pencil
+un cahier|a notebook
+un sac|a bag
+une clé|a key
+un téléphone|a phone
+un ordinateur|a computer
+un écran|a screen
+une montre|a watch
+une photo|a photo
+une bouteille|a bottle
+un verre|a glass
+une tasse|a cup
+une porte|a door
+une fenêtre|a window
+un mur|a wall
+un papier|a piece of paper
+un journal|a newspaper
+un vélo|a bicycle
+une voiture|a car
+un train|a train
+un bus|a bus
+une maison|a house
+un appartement|an apartment
+une école|a school
+un bureau|an office / desk
+un cadeau|a gift
+un objet|an object
+les clés|the keys
+des livres|some books
+c'est|it is / this is
+ce sont|these are
+qu'est-ce que c'est ?|what is it?
+? ___ table (a table)|une|un|des|Table is feminine.
+? ___ livre (the book)|le|la|les|Livre is masculine.
+? ___ école (the school)|l'|le|la|École begins with a vowel.
+? ___ clés (the keys)|les|la|le|Les is plural.
+? ___ des livres. (These are books.)|Ce sont|C'est|Je suis|Use ce sont for a plural identification.
+# Family & people|Talk about relatives and use possessives.|Mon, ma, mes mean my; ton, ta, tes mean your (informal); son, sa, ses mean his/her. The form depends on the noun, not the owner's gender. Use mon before a feminine noun beginning with a vowel, such as mon amie.|Mon père — my father; Ma mère — my mother; Mes parents — my parents|Vous avez des enfants ?|Non, mais j'ai deux chiens.|Et votre famille ?|Ma famille habite aux États-Unis.
+la famille|family
+le père|father
+la mère|mother
+les parents|parents
+le frère|brother
+la sœur|sister
+le mari|husband
+la femme|wife / woman
+le fils|son
+la fille|daughter / girl
+l'enfant|child
+le bébé|baby
+le grand-père|grandfather
+la grand-mère|grandmother
+les grands-parents|grandparents
+l'oncle|uncle
+la tante|aunt
+le cousin|male cousin
+la cousine|female cousin
+l'ami|male friend
+l'amie|female friend
+le voisin|male neighbour
+la voisine|female neighbour
+le collègue|male colleague
+la collègue|female colleague
+le chien|dog
+le chat|cat
+le nom de famille|surname
+mon père|my father
+ma mère|my mother
+mes parents|my parents
+ton frère|your brother (informal)
+ta sœur|your sister (informal)
+son mari|his/her husband
+sa femme|his/her wife
+notre maison|our house
+votre famille|your family (polite or plural)
+leurs enfants|their children
+marié|married (masculine)
+mariée|married (feminine)
+célibataire|single (not married)
+? ___ mère (my mother)|ma|mon|mes|Mère is feminine singular.
+? ___ parents (my parents)|mes|ma|mon|Parents is plural.
+? ___ amie (my female friend)|mon|ma|mes|Use mon before a feminine noun beginning with a vowel.
+? ___ frère (your brother, informal)|ton|ta|tes|Frère is masculine singular.
+? ___ maison (our house)|notre|nos|leur|Notre is singular.
+# Everyday actions|Conjugate regular -er verbs.|For most regular -er verbs, remove -er and add -e, -es, -e, -ons, -ez, -ent. For parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The final -ent in ils parlent is silent. Some -er verbs have spelling changes.|Je travaille à Berne. — I work in Bern.; Nous parlons anglais. — We speak English.; Vous aimez le café ? — Do you like coffee?|Vous travaillez aujourd'hui ?|Oui, je travaille ce matin.|Vous parlez français ?|Un peu. J'apprends le français.
+parler|to speak
+travailler|to work
+habiter|to live / reside
+aimer|to like / love
+adorer|to love / adore
+détester|to hate
+écouter|to listen to
+regarder|to watch / look at
+jouer|to play
+marcher|to walk
+chercher|to look for
+trouver|to find
+donner|to give
+demander|to ask
+répondre|to answer
+manger|to eat
+boire|to drink
+acheter|to buy
+payer|to pay
+préparer|to prepare
+cuisiner|to cook
+laver|to wash
+nettoyer|to clean
+ranger|to tidy
+porter|to wear / carry
+ouvrir|to open
+fermer|to close
+commencer|to start
+terminer|to finish
+continuer|to continue
+arriver|to arrive
+rester|to stay
+partir|to leave
+rentrer|to return home
+attendre|to wait
+étudier|to study
+apprendre|to learn
+comprendre|to understand
+lire|to read
+écrire|to write
+dormir|to sleep
+courir|to run
+nager|to swim
+visiter|to visit (a place)
+habiter à Berne|to live in Bern
+? Je ___ anglais. (parler)|parle|parles|parlez|Je takes -e.
+? Nous ___ à Berne. (travailler)|travaillons|travaillez|travaillent|Nous takes -ons.
+? Vous ___ le café ? (aimer)|aimez|aimes|aimons|Vous takes -ez.
+? Ils ___ la télévision. (regarder)|regardent|regardez|regardons|Ils takes -ent.
+? Tu ___ de la musique. (écouter)|écoutes|écoute|écoutez|Tu takes -es.
+# Food & drinks|Order something and use partitive articles.|Use du for masculine food or drink, de la for feminine, de l' before a vowel, and des for plural amounts. After most negative verbs, these become de or d': Je ne bois pas de café. After aimer, use the definite article: J'aime le café.|Je voudrais un café. — I would like a coffee.; Je bois de l'eau. — I drink water.; Je mange du pain. — I eat bread.|Bonjour, vous désirez ?|Je voudrais un café et un croissant.|Autre chose ?|Non, merci. L'addition, s'il vous plaît.
+le pain|bread
+le beurre|butter
+le fromage|cheese
+le lait|milk
+l'eau|water
+le café|coffee
+le thé|tea
+le chocolat|chocolate
+le sucre|sugar
+le sel|salt
+le poivre|pepper
+l'huile|oil
+le riz|rice
+les pâtes|pasta
+la soupe|soup
+la salade|salad
+la viande|meat
+le poulet|chicken
+le poisson|fish
+le bœuf|beef
+le porc|pork
+l'œuf|egg
+les légumes|vegetables
+les fruits|fruit
+la pomme|apple
+la banane|banana
+l'orange|orange
+la tomate|tomato
+la carotte|carrot
+la pomme de terre|potato
+l'oignon|onion
+l'ail|garlic
+le croissant|croissant
+le sandwich|sandwich
+le gâteau|cake
+la glace|ice cream
+le jus|juice
+le petit-déjeuner|breakfast
+le déjeuner|lunch (France)
+le dîner|dinner (France)
+le souper|evening meal (Swiss French)
+le repas|meal
+le menu|menu
+l'addition|bill (restaurant)
+je voudrais|I would like
+j'ai faim|I'm hungry
+j'ai soif|I'm thirsty
+c'est délicieux|it's delicious
+sans sucre|without sugar
+à emporter|to take away
+sur place|to eat here
+? Je mange ___ pain.|du|de la|des|Pain is masculine singular.
+? Je bois ___ eau.|de l'|du|de la|Eau begins with a vowel.
+? Je ne bois pas ___ café.|de|du|le|A partitive usually becomes de after negation.
+? Je ___ un café, s'il vous plaît.|voudrais|suis|parle|Je voudrais is a polite request.
+? J'aime ___ fromage.|le|du|de|Aimer takes the definite article for general likes.
+# Time, dates & routines|Say when things happen and use reflexive verbs.|Use il est for the time: Il est huit heures. Use à for a specific time. Days and months are normally lowercase. Reflexive verbs use me, te, se, nous, vous, se, e.g. je me lève, tu te lèves, il se lève.|Je me lève à sept heures. — I get up at seven.; Il est midi. — It's noon.; On est lundi. — It's Monday.|À quelle heure tu te lèves ?|À six heures et demie.|Tu travailles demain ?|Oui, à huit heures.
+lundi|Monday
+mardi|Tuesday
+mercredi|Wednesday
+jeudi|Thursday
+vendredi|Friday
+samedi|Saturday
+dimanche|Sunday
+janvier|January
+février|February
+mars|March
+avril|April
+mai|May
+juin|June
+juillet|July
+août|August
+septembre|September
+octobre|October
+novembre|November
+décembre|December
+aujourd'hui|today
+demain|tomorrow
+hier|yesterday
+maintenant|now
+bientôt|soon
+plus tard|later
+le matin|morning
+l'après-midi|afternoon
+le soir|evening
+la nuit|night
+midi|noon
+minuit|midnight
+une heure|one hour
+une minute|one minute
+la semaine|week
+le mois|month
+l'année|year
+le week-end|weekend
+à quelle heure ?|at what time?
+il est huit heures|it is eight o'clock
+et demie|and a half (time)
+et quart|quarter past
+moins le quart|quarter to
+se lever|to get up
+se réveiller|to wake up
+se laver|to wash oneself
+s'habiller|to get dressed
+se coucher|to go to bed
+je me lève|I get up
+je me couche|I go to bed
+souvent|often
+toujours|always
+parfois|sometimes
+jamais|never
+? Il ___ huit heures.|est|a|sont|Use il est to tell time.
+? Je ___ lève à sept heures.|me|te|se|Je uses me.
+? Tu ___ couches tôt.|te|me|se|Tu uses te.
+? Le jour après lundi est...|mardi|dimanche|mercredi|Tuesday follows Monday.
+? Je travaille ___ neuf heures.|à|en|de|À is used before a clock time.
+# Getting around|Ask for directions and use aller, à and de.|Aller (to go) is irregular: je vais, tu vas, il va, nous allons, vous allez, ils vont. À + le becomes au, à + les becomes aux. With cities use à: à Lausanne. With feminine countries use en: en Suisse. Use de to express origin.|Je vais à la gare. — I go to the station.; Nous allons au travail. — We go to work.; Où est la gare ? — Where is the station?|Excusez-moi, où est la gare ?|Allez tout droit, puis à gauche.|C'est loin ?|Non, à cinq minutes à pied.
+aller|to go
+je vais|I go / I am going
+tu vas|you go (informal)
+il va|he goes
+nous allons|we go
+vous allez|you go (polite or plural)
+ils vont|they go (masculine or mixed)
+la gare|train station
+l'arrêt de bus|bus stop
+le quai|platform
+le billet|ticket
+l'horaire|timetable
+le trajet|journey
+le retard|delay
+le départ|departure
+l'arrivée|arrival
+la correspondance|connection
+le centre-ville|city centre
+la rue|street
+la route|road
+le carrefour|intersection
+le pont|bridge
+la banque|bank
+la poste|post office
+la pharmacie|pharmacy
+l'hôpital|hospital
+la boulangerie|bakery
+le supermarché|supermarket
+la station-service|petrol station
+à gauche|to the left
+à droite|to the right
+tout droit|straight ahead
+près de|near
+loin de|far from
+à côté de|next to
+en face de|opposite
+devant|in front of
+derrière|behind
+entre|between
+à pied|on foot
+en voiture|by car
+en train|by train
+où est la gare ?|where is the train station?
+combien de temps ?|how long?
+? Je ___ à Lausanne.|vais|va|allez|Je takes vais.
+? Je vais ___ travail.|au|à le|aux|À + le contracts to au.
+? Nous ___ à la gare.|allons|allez|vont|Nous takes allons.
+? Turn left.|à gauche|à droite|tout droit|À gauche means to the left.
+? Je suis ___ Suisse.|en|à|au|Use en for Suisse.
+# Home & describing things|Describe rooms, colours and adjective agreement.|Adjectives usually agree with the noun in gender and number. Add -e for many feminine forms and -s for most plurals. Many adjectives follow the noun, especially colours; common adjectives such as petit and grand often precede it. Il y a means there is or there are.|Une petite maison — a small house; Une voiture bleue — a blue car; Il y a deux chambres. — There are two bedrooms.|Vous habitez dans une maison ?|Oui, une petite maison.|Il y a un jardin ?|Oui, derrière la maison.
+la chambre|bedroom
+la cuisine|kitchen
+le salon|living room
+la salle de bains|bathroom
+les toilettes|toilet / restroom
+le couloir|hallway
+le jardin|garden
+le balcon|balcony
+le garage|garage
+le toit|roof
+le sol|floor
+le lit|bed
+le canapé|sofa
+l'armoire|wardrobe
+le réfrigérateur|refrigerator
+le four|oven
+la lampe|lamp
+la douche|shower
+la baignoire|bathtub
+la serviette|towel
+le miroir|mirror
+le loyer|rent
+la clé|the key
+petit|small (masculine)
+petite|small (feminine)
+grand|big / tall (masculine)
+grande|big / tall (feminine)
+beau|beautiful (masculine)
+belle|beautiful (feminine)
+nouveau|new (masculine)
+nouvelle|new (feminine)
+vieux|old (masculine)
+vieille|old (feminine)
+propre|clean
+sale|dirty
+rouge|red
+bleu|blue (masculine)
+bleue|blue (feminine)
+vert|green (masculine)
+verte|green (feminine)
+blanc|white (masculine)
+blanche|white (feminine)
+noir|black (masculine)
+noire|black (feminine)
+jaune|yellow
+gris|grey (masculine)
+grise|grey (feminine)
+il y a|there is / there are
+dans|in / inside
+sur|on
+sous|under
+? Une ___ maison. (small)|petite|petit|petits|Maison is feminine. Une petite maison is the usual order.
+? Une voiture ___. (blue)|bleue|bleu|bleus|Voiture is feminine.
+? ___ deux chambres. (There are)|Il y a|Il est|Ils ont|Il y a works for singular and plural.
+? Le canapé est ___. (white)|blanc|blanche|blanches|Canapé is masculine.
+? The keys are on the table.|Les clés sont sur la table.|Les clés sont sous la table.|Les clés sont dans la table.|Sur means on.
+# Shopping & money|Ask prices, use demonstratives and quantities.|Ce (masculine), cet (masculine before a vowel or mute h), cette (feminine) and ces (plural) mean this/these. Combien coûte...? asks the price of one thing; combien coûtent...? asks about plural things. A quantity like un kilo is followed by de.|Cette chemise coûte vingt francs. — This shirt costs twenty francs.; Je voudrais un kilo de pommes. — I'd like a kilo of apples.; Combien ça coûte ? — How much does it cost?|Bonjour, combien coûte cette chemise ?|Trente francs.|Je peux l'essayer ?|Oui, bien sûr.
+le magasin|shop
+le marché|market
+le prix|price
+l'argent|money
+le franc|franc
+le centime|centime
+la carte bancaire|bank card
+les espèces|cash
+la monnaie|change / currency
+le reçu|receipt
+le ticket de caisse|sales receipt
+la caisse|checkout
+la taille|size
+le vêtement|item of clothing
+la chemise|shirt
+le pantalon|trousers
+le jean|jeans
+la robe|dress
+la jupe|skirt
+le pull|sweater
+le manteau|coat
+les chaussures|shoes
+les chaussettes|socks
+le chapeau|hat
+la ceinture|belt
+cher|expensive (masculine)
+chère|expensive (feminine)
+bon marché|inexpensive
+essayer|to try on / try
+coûter|to cost
+vendre|to sell
+choisir|to choose
+un kilo|one kilogram
+un litre|one litre
+un peu de|a little of
+beaucoup de|a lot of
+combien ça coûte ?|how much does it cost?
+je peux payer par carte ?|can I pay by card?
+c'est trop cher|it's too expensive
+je prends ça|I'll take that
+ce pantalon|this pair of trousers
+cette chemise|this shirt
+ces chaussures|these shoes
+cet ordinateur|this computer
+? ___ chemise (this shirt)|cette|ce|cet|Chemise is feminine.
+? ___ ordinateur (this computer)|cet|ce|cette|Use cet before a masculine vowel-starting noun.
+? Un kilo ___ pommes.|de|des|du|A quantity is followed by de.
+? How much does it cost?|Combien ça coûte ?|Quelle heure est-il ?|Où est la caisse ?|Combien asks how much.
+? ___ chaussures (these shoes)|ces|cette|ce|Ces is plural.
+# Questions & conversation|Ask simple questions and connect ideas.|You can make a yes/no question with rising intonation (Tu parles français ?) or est-ce que (Est-ce que tu parles français ?). Questions can start with où, quand, comment, pourquoi, combien or qui. Use parce que to give a reason, et to join ideas, mais for contrast.|Où habitez-vous ? — Where do you live?; Est-ce que tu comprends ? — Do you understand?; Pourquoi ? Parce que je travaille. — Why? Because I work.|Tu parles français ?|Un peu, mais je comprends mal.|Pourquoi tu apprends le français ?|Parce que j'habite en Suisse.
+qui ?|who?
+quoi ?|what?
+que ?|what? (before a verb in a question)
+où ?|where?
+quand ?|when?
+comment ?|how?
+pourquoi ?|why?
+combien ?|how much / how many?
+quel ?|which / what? (masculine)
+quelle ?|which / what? (feminine)
+quels ?|which / what? (masculine plural)
+quelles ?|which / what? (feminine plural)
+est-ce que ?|yes/no question marker
+parce que|because
+et|and
+ou|or
+mais|but
+donc|so / therefore
+aussi|also
+avec|with
+sans|without
+pour|for
+très|very
+assez|quite / enough
+trop|too (much)
+un peu|a little
+bien|well
+mal|badly
+ensemble|together
+seul|alone (masculine)
+vraiment|really
+je ne sais pas|I don't know
+je pense que|I think that
+qu'est-ce que ça veut dire ?|what does that mean?
+comment dit-on ... en français ?|how do you say ... in French?
+? ___ habites-tu ? (Where)|Où|Quand|Qui|Où asks where.
+? ___ tu apprends le français ? (Why)|Pourquoi|Combien|Quand|Pourquoi asks why.
+? Je travaille ___ j'ai besoin d'argent.|parce que|ou|mais|Parce que gives a reason.
+? ___ heure est-il ?|Quelle|Quel|Quelles|Heure is feminine singular.
+? Which means “but”?|mais|et|donc|Mais introduces a contrast.
+# Needs & feelings|Use negation and common expressions with avoir.|To negate a verb, place ne (n' before a vowel) before it and pas after it: Je ne comprends pas. In speech, ne is often dropped, but practise the full form. Use avoir for physical states such as faim, soif, froid and chaud.|Je n'ai pas faim. — I'm not hungry.; J'ai froid. — I'm cold.; Je ne parle pas français. — I don't speak French.|Ça va ?|Pas très bien. J'ai mal à la tête.|Tu veux de l'eau ?|Oui, merci.
+content|happy (masculine)
+contente|happy (feminine)
+triste|sad
+fatigué|tired (masculine)
+fatiguée|tired (feminine)
+malade|sick
+stressé|stressed (masculine)
+inquiet|worried (masculine)
+heureux|happy (masculine)
+heureuse|happy (feminine)
+j'ai froid|I'm cold
+j'ai chaud|I'm hot
+j'ai peur|I'm afraid
+j'ai sommeil|I'm sleepy
+j'ai besoin de|I need
+j'ai envie de|I feel like / I want to
+j'ai mal à la tête|I have a headache
+la tête|head
+le visage|face
+les yeux|eyes
+le nez|nose
+la bouche|mouth
+l'oreille|ear
+le bras|arm
+la main|hand
+le doigt|finger
+le dos|back
+le ventre|belly / stomach
+la jambe|leg
+le pied|foot
+le médecin|doctor
+le médicament|medicine
+la douleur|pain
+la fièvre|fever
+le rendez-vous|appointment
+ça fait mal|it hurts
+je ne peux pas|I can't
+je n'ai pas le temps|I don't have time
+ne ... pas|not
+? Je ___ parle ___ français.|ne / pas|pas / ne|n' / pas|Ne comes before the consonant-starting verb, pas after.
+? J'___ froid.|ai|suis|est|French uses avoir froid.
+? Je ___ ai pas faim.|n'|ne|pas|Ne becomes n' before ai.
+? I have a headache.|J'ai mal à la tête.|J'ai faim.|Je suis la tête.|Avoir mal à means to hurt in a body part.
+? Which means “I need”?|j'ai besoin de|j'ai envie de|j'ai sommeil|Avoir besoin de means to need.
+# Plans & abilities|Use pouvoir, vouloir, devoir and the near future.|Pouvoir (can): je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Vouloir (want): je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Devoir (must): je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Follow these verbs with an infinitive. For plans, use aller + infinitive.|Je peux venir. — I can come.; Je dois travailler. — I have to work.; Demain, je vais étudier. — Tomorrow I'm going to study.|Tu veux venir ce soir ?|Je ne peux pas, je dois travailler.|Et demain ?|Demain, je vais être libre.
+pouvoir|to be able to / can
+vouloir|to want
+devoir|to have to / must
+faire|to do / make
+venir|to come
+prendre|to take
+mettre|to put
+savoir|to know how / know a fact
+connaître|to know / be familiar with
+voir|to see
+sortir|to go out
+revenir|to come back
+je peux|I can
+vous pouvez|you can (polite or plural)
+je veux|I want
+vous voulez|you want (polite or plural)
+je dois|I must / have to
+vous devez|you must (polite or plural)
+je fais|I do / make
+je prends|I take
+je viens|I come
+je sais|I know
+je vais travailler|I'm going to work
+on va manger|we're going to eat
+ce soir|this evening
+ce matin|this morning
+la semaine prochaine|next week
+lundi prochain|next Monday
+le projet|plan / project
+libre|free / available
+occupé|busy (masculine)
+possible|possible
+impossible|impossible
+facile|easy
+difficile|difficult
+je peux vous aider ?|can I help you? (polite)
+je dois y aller|I have to go
+on y va ?|shall we go?
+? Je ___ travailler. (must)|dois|veux|peux|Devoir expresses obligation.
+? Vous ___ répéter ? (can)|pouvez|peut|peux|Vous takes pouvez.
+? Demain, je vais ___. (work)|travailler|travaille|travailles|The near future uses an infinitive.
+? Nous ___ venir. (want)|voulons|voulez|veulent|Nous takes voulons.
+? Je peux ___. (help)|aider|aide|aides|Pouvoir is followed by an infinitive.
+# Work & daily life in Switzerland|Talk about work and everyday practical needs.|Use travailler comme + profession. A profession after être usually has no article: Je suis ingénieur. Use à for a city, chez for a person or company, and dans for a sector or place. In Swiss French, a mobile phone is often called un natel.|Je travaille dans la construction. — I work in construction.; Je suis employé. — I am an employee.; Je travaille dans une entreprise locale. — I work for a local company.|Vous travaillez dans quel domaine ?|Dans la construction.|Vous commencez tôt ?|Oui, à sept heures.
+le travail|work
+le métier|profession / trade
+l'entreprise|company
+le patron|boss
+la patronne|female boss
+l'employé|employee (male)
+l'employée|employee (female)
+l'équipe|team
+le chantier|construction site
+le bâtiment|building
+la construction|construction
+la machine|machine
+l'outil|tool
+le marteau|hammer
+le tournevis|screwdriver
+la vis|screw
+le clou|nail
+le bois|wood
+le béton|concrete
+le casque|helmet
+les gants|gloves
+le plan|plan / drawing
+la sécurité|safety
+le contrat|contract
+le salaire|salary
+la pause|break
+la réunion|meeting
+le formulaire|form
+la commune|municipality
+l'assurance|insurance
+le permis de séjour|residence permit
+la carte d'identité|ID card
+le passeport|passport
+le natel|mobile phone (Swiss French)
+le portable|mobile phone (France)
+le courrier|mail
+le canton|canton
+les vacances|holidays
+à l'heure|on time
+en retard|late
+je travaille dans la construction|I work in construction
+? Je travaille ___ Lausanne.|à|en|au|Use à before a city.
+? Je travaille ___ la construction.|dans|chez|sur|Dans is used for a field of work.
+? Which means construction site?|le chantier|le contrat|le canton|Chantier means construction site.
+? Je suis ___. (an employee, male)|employé|employée|employés|Professions after être usually omit an article.
+? In Swiss French, un natel is a...|mobile phone|helmet|train ticket|Natel is a Swiss French term for a mobile phone.
+# Leisure, weather & preferences|Talk about free time and compare simple things.|Use faire de for many activities (faire du sport) and jouer à for games (jouer au football). For the weather use il fait beau/froid/chaud, il pleut or il neige. Use plus ... que and moins ... que for comparisons; aussi ... que expresses equality.|Je fais du sport. — I exercise.; Il fait beau. — The weather is nice.; Le train est plus rapide que le bus. — The train is faster than the bus.|Qu'est-ce que tu fais le week-end ?|Je fais du sport et je promène mes chiens.|Il fait beau demain ?|Oui, on va marcher.
+le sport|sport
+le football|football / soccer
+le tennis|tennis
+la natation|swimming
+la course à pied|running
+la randonnée|hiking
+le ski|skiing
+la montagne|mountain
+le lac|lake
+la forêt|forest
+le parc|park
+la plage|beach
+le cinéma|cinema
+le film|film / movie
+la musique|music
+la chanson|song
+le concert|concert
+le voyage|trip
+la promenade|walk / stroll
+promener le chien|to walk the dog
+faire du sport|to exercise
+jouer au football|to play football
+faire du ski|to ski
+faire une randonnée|to go hiking
+le temps|weather / time
+le soleil|sun
+la pluie|rain
+la neige|snow
+le vent|wind
+le nuage|cloud
+il fait beau|the weather is nice
+il fait mauvais|the weather is bad
+il fait froid|it's cold (weather)
+il fait chaud|it's hot (weather)
+il pleut|it's raining
+il neige|it's snowing
+rapide|fast
+lent|slow (masculine)
+plus ... que|more ... than
+moins ... que|less ... than
+aussi ... que|as ... as
+? Je joue ___ football.|au|du|de la|Jouer à + le becomes jouer au.
+? Je fais ___ sport.|du|au|le|Faire de + le becomes faire du.
+? Which means it's raining?|il pleut|il neige|il fait beau|Pleuvoir means to rain.
+? Le train est ___ rapide que le bus. (faster)|plus|moins|aussi|Plus ... que expresses more than.
+? Il ___ beau.|fait|est|a|Use faire for this weather expression.
+# Yesterday & simple stories|Start using the passé composé.|For completed past actions, use avoir (usually) or être in the present plus a past participle. Regular -er verbs use -é: parler → parlé. Common forms include fait, pris, vu, eu, été. Aller, venir and some other movement verbs use être; the participle agrees with the subject (elle est allée).|J'ai travaillé hier. — I worked yesterday.; J'ai mangé une pomme. — I ate an apple.; Je suis allé à Lausanne. — I went to Lausanne (male speaker).|Qu'est-ce que tu as fait hier ?|J'ai travaillé, puis j'ai fait du sport.|Tu es allé à Berne ?|Oui, en train.
+j'ai parlé|I spoke
+j'ai travaillé|I worked
+j'ai mangé|I ate
+j'ai acheté|I bought
+j'ai regardé|I watched
+j'ai écouté|I listened
+j'ai étudié|I studied
+j'ai terminé|I finished
+j'ai fait|I did / made
+j'ai pris|I took
+j'ai vu|I saw
+j'ai lu|I read (past)
+j'ai écrit|I wrote
+j'ai bu|I drank
+j'ai eu|I had
+j'ai été|I was / have been
+j'ai compris|I understood
+j'ai dormi|I slept
+je suis allé|I went (male speaker)
+je suis allée|I went (female speaker)
+je suis arrivé|I arrived (male speaker)
+je suis arrivée|I arrived (female speaker)
+je suis parti|I left (male speaker)
+je suis partie|I left (female speaker)
+je suis venu|I came (male speaker)
+la semaine dernière|last week
+le mois dernier|last month
+avant-hier|the day before yesterday
+hier soir|yesterday evening
+puis|then
+ensuite|next / afterwards
+d'abord|first
+finalement|finally
+qu'est-ce que tu as fait ?|what did you do?
+? J'ai ___ hier. (worked)|travaillé|travailler|travaille|Regular -er past participles end in -é.
+? Je ___ allé à Berne. (male)|suis|ai|es|Aller uses être in the passé composé.
+? Elle est ___. (arrived)|arrivée|arrivé|arriver|With être, the participle agrees with elle.
+? J'ai ___ du café. (drunk)|bu|boire|bois|Bu is the past participle of boire.
+? Which means last week?|la semaine dernière|la semaine prochaine|demain|Dernière means last here.
